@@ -3,7 +3,7 @@
 ### Partendo da un parallelepipedo modello gli 8 vertici per creare una forma più allungata e stretta, fedele alla forma del lavandino, attraverso i comandi di sposta e scala.
 https://github.com/BassoGiorgia/labmod17_ex3/blob/master/img/tutorial/1.jpg?raw=true
 https://github.com/BassoGiorgia/labmod17_ex3/blob/master/img/tutorial/2.jpg?raw=true
-Ammorbidisco i lati, per creare forme più curve attraverso l'aggiunta di loop.
+### Ammorbidisco i lati, per creare forme più curve attraverso l'aggiunta di loop.
 ## Griglia
 ### Attraverso il comando swiftloop e lavorando su vertici, spigoli e facce, infittisco la griglia, per formare quel che sarà poi la concavità del lavandino.
 https://github.com/BassoGiorgia/labmod17_ex3/blob/master/img/tutorial/3.jpg?raw=true
